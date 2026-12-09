@@ -4,6 +4,10 @@ One folder per exam domain and one note per numbered sub-topic (53 notes), mirro
 
 **How the notes were built:** each note is drawn only from the suggested readings linked in the study guide, which were read in full on 9 Dec 2026 (version 2), mostly in a real browser, with a fetch tool as fallback. arXiv papers were read as full HTML papers, not just abstracts. This version replaces the first build (2 Dec 2026), which was based on shorter summaries. No outside knowledge was added. Each note ends with the sources it was built from. When a domain's own readings don't cover a sub-topic, the note uses the guide's readings from another domain and marks them “listed under Domain N”. Any remaining gaps are stated under **Coverage gap**.
 
+## Extra material
+
+- [NCA-AIIO Cheat Sheet](Cheat%20Sheets/NCA-AIIO%20Cheat%20Sheet.md): a plain-English cheat sheet for the NVIDIA NCA-AIIO (AI Infrastructure and Operations) exam. It is separate from the NCP-AAI notes and is **not** limited to the study guide's readings.
+
 ## Guide links that could not be used
 
 - All NVIDIA DLI course pages (Building Agentic AI Applications with LLMs, Building RAG Agents With LLMs, Evaluating RAG and Semantic Search Systems, Deploying RAG Pipelines for Production at Scale, Adding New Knowledge to LLMs): course pages render with empty objectives and outlines (checked with a fetch tool and in a real browser). (learn.nvidia.com)
