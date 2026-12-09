@@ -40,6 +40,7 @@ objective: "Implement retrieval pipelines (RAG, embedded search, hybrid approach
 ## Coverage gap
 
 - The Domain 6 reading uses “hybrid” to mean RAG plus fine-tuning (RAFT). None of the readings describe keyword-plus-vector hybrid search or ranking fusion.
+- Filled in **Beyond the Guide** (outside the guide's readings): [Hybrid Search and Reranking](../Beyond%20the%20Guide/Hybrid%20Search%20and%20Reranking.md) · [Multimodal Models and Embeddings](../Beyond%20the%20Guide/Multimodal%20Models%20and%20Embeddings.md)
 
 ## Sources
 

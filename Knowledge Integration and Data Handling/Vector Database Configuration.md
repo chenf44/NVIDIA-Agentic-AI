@@ -29,6 +29,7 @@ objective: "Configure and optimize vector databases for fast retrieval."
 ## Coverage gap
 
 - None of the guide's readings cover index types (HNSW, IVF), distance metrics or vector DB tuning parameters.
+- Filled in **Beyond the Guide** (outside the guide's readings): [Vector Index Tuning](../Beyond%20the%20Guide/Vector%20Index%20Tuning.md)
 
 ## Sources
 

@@ -31,6 +31,7 @@ objective: "Deploy layered safety frameworks (filters, escalation protocols)."
 ## Coverage gap
 
 - None of the Domain 9 readings describe escalation workflows (routing to human reviewers, severity tiers). Domain 10's OneReach article (10.4) covers tiered oversight and escalation paths.
+- Filled in **Beyond the Guide** (outside the guide's readings): [Escalation and Human Oversight in Practice](../Beyond%20the%20Guide/Escalation%20and%20Human%20Oversight%20in%20Practice.md)
 
 ## Sources
 

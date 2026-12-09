@@ -35,6 +35,7 @@ objective: "Build extract, transform, and load (ETL) pipelines to integrate ente
 ## Coverage gap
 
 - None of the readings cover ETL tooling (schedulers, CDC, orchestration frameworks). The examples are agent pipelines and NVIDIA ingestion services.
+- Filled in **Beyond the Guide** (outside the guide's readings): [ETL and Change Data Capture for RAG](../Beyond%20the%20Guide/ETL%20and%20Change%20Data%20Capture%20for%20RAG.md)
 
 ## Sources
 

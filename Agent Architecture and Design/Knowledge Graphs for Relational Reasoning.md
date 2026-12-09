@@ -28,6 +28,7 @@ objective: "Integrate knowledge graphs to enable relational reasoning."
 ## Coverage gap
 
 - None of the guide's readings explain how to build or query a knowledge graph (schema design, graph databases, query languages). The graph material here comes from two Domain 5 readings; the Domain 1 readings use vector stores and structured databases.
+- Filled in **Beyond the Guide** (outside the guide's readings): [Knowledge Graphs in Practice](../Beyond%20the%20Guide/Knowledge%20Graphs%20in%20Practice.md)
 
 ## Sources
 

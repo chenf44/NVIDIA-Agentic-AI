@@ -32,6 +32,7 @@ objective: "Integrate generative and multimodal models (text, vision, audio)."
 ## Coverage gap
 
 - The guide's multimodal reading is a 16-minute video whose description gives only the four steps. The notebook it links to isn't one of the guide's sources, so audio and vision model integration details are thin.
+- Filled in **Beyond the Guide** (outside the guide's readings): [Multimodal Models and Embeddings](../Beyond%20the%20Guide/Multimodal%20Models%20and%20Embeddings.md)
 
 ## Sources
 

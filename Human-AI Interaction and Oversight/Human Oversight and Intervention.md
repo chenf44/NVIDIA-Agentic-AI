@@ -44,6 +44,7 @@ objective: "Enable human oversight and intervention for accountability and trust
 ## Coverage gap
 
 - None of the readings give numeric confidence thresholds for adaptive autonomy or escalation. OneReach describes the pattern only.
+- Filled in **Beyond the Guide** (outside the guide's readings): [Escalation and Human Oversight in Practice](../Beyond%20the%20Guide/Escalation%20and%20Human%20Oversight%20in%20Practice.md)
 
 ## Sources
 

@@ -41,6 +41,7 @@ objective: "Apply MLOps practices for continuous integration and continuous deli
 ## Coverage gap
 
 - None of the Domain 4 readings describe a CI/CD pipeline for models or agents. Domain 2 and 3 readings mention running offline evals and fault-injection tests in CI/CD (see 2.4 and 3.1).
+- Filled in **Beyond the Guide** (outside the guide's readings): [CI/CD, Model Registry, and Retraining](../Beyond%20the%20Guide/CI-CD%2C%20Model%20Registry%2C%20and%20Retraining.md)
 
 ## Sources
 
