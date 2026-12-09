@@ -1,7 +1,7 @@
 ---
 subtopic: "4.4"
 domain: "4. Deployment and Scaling"
-exam_weight: "5%"
+exam_weight: "13%"
 objective: "Scale deployments using containerization (Docker, Kubernetes) with load balancing."
 ---
 

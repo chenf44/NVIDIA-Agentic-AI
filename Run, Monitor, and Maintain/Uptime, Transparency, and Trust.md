@@ -1,7 +1,7 @@
 ---
 subtopic: "8.5"
 domain: "8. Run, Monitor, and Maintain"
-exam_weight: "7%"
+exam_weight: "5%"
 objective: "Ensure continuous uptime, transparency, and trust in live deployments."
 ---
 

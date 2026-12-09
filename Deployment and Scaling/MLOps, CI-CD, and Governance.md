@@ -1,7 +1,7 @@
 ---
 subtopic: "4.2"
 domain: "4. Deployment and Scaling"
-exam_weight: "5%"
+exam_weight: "13%"
 objective: "Apply MLOps practices for continuous integration and continuous delivery (CI/CD) workflows, monitoring, and governance."
 ---
 
