@@ -1,7 +1,7 @@
 ---
 subtopic: "8.2"
 domain: "8. Run, Monitor, and Maintain"
-exam_weight: "7%"
+exam_weight: "5%"
 objective: "Track logs, errors, and anomalies for root cause diagnosis."
 ---
 

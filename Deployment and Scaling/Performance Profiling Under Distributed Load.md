@@ -1,7 +1,7 @@
 ---
 subtopic: "4.3"
 domain: "4. Deployment and Scaling"
-exam_weight: "5%"
+exam_weight: "13%"
 objective: "Profile performance and reliability under distributed system loads."
 ---
 

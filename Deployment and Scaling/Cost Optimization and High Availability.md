@@ -1,7 +1,7 @@
 ---
 subtopic: "4.5"
 domain: "4. Deployment and Scaling"
-exam_weight: "5%"
+exam_weight: "13%"
 objective: "Optimize deployment costs while ensuring high availability."
 ---
 

@@ -1,7 +1,7 @@
 ---
 subtopic: "8.4"
 domain: "8. Run, Monitor, and Maintain"
-exam_weight: "7%"
+exam_weight: "5%"
 objective: "Implement automated tuning, retraining, and versioning in production."
 ---
 

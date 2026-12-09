@@ -32,22 +32,22 @@ Source: [NVIDIA certification page](https://www.nvidia.com/en-eu/learn/certifica
 
 ### Domain weights
 
-NVIDIA's certification page and the September 2025 study guide PDF give **different weights for two domains** (marked ⚠️). The page's weights add up to 98% and the guide's to 92%, so neither is exact. Plan with the page's numbers, which are newer.
+Weights follow [NVIDIA's certification page](https://www.nvidia.com/en-eu/learn/certification/agentic-ai-professional/) (checked 9 Dec 2026), and the `exam_weight` field in every note uses the same values.
 
-| Domain | NVIDIA page | Study guide PDF |
+| Domain | % of exam | What it covers |
 |---|---|---|
-| 1. [Agent Architecture and Design](Agent%20Architecture%20and%20Design/) | 15% | 15% |
-| 2. [Agent Development](Agent%20Development/) | 15% | 15% |
-| 3. [Evaluation and Tuning](Evaluation%20and%20Tuning/) | 13% | 13% |
-| 4. [Deployment and Scaling](Deployment%20and%20Scaling/) | 13% | 5% ⚠️ |
-| 5. [Cognition, Planning, and Memory](Cognition%2C%20Planning%2C%20and%20Memory/) | 10% | 10% |
-| 6. [Knowledge Integration and Data Handling](Knowledge%20Integration%20and%20Data%20Handling/) | 10% | 10% |
-| 7. [NVIDIA Platform Implementation](NVIDIA%20Platform%20Implementation/) | 7% | 7% |
-| 8. [Run, Monitor, and Maintain](Run%2C%20Monitor%2C%20and%20Maintain/) | 5% | 7% ⚠️ |
-| 9. [Safety, Ethics, and Compliance](Safety%2C%20Ethics%2C%20and%20Compliance/) | 5% | 5% |
-| 10. [Human-AI Interaction and Oversight](Human-AI%20Interaction%20and%20Oversight/) | 5% | 5% |
+| 1. [Agent Architecture and Design](Agent%20Architecture%20and%20Design/) | 15% | Foundational structuring and design of agentic AI systems: how agents interact, reason and communicate |
+| 2. [Agent Development](Agent%20Development/) | 15% | Practical building, integration and enhancement of agents |
+| 3. [Evaluation and Tuning](Evaluation%20and%20Tuning/) | 13% | Measuring, comparing and optimizing agent performance |
+| 4. [Deployment and Scaling](Deployment%20and%20Scaling/) | 13% | Operationalizing and scaling agentic systems |
+| 5. [Cognition, Planning, and Memory](Cognition%2C%20Planning%2C%20and%20Memory/) | 10% | Reasoning strategies, decision-making and memory management |
+| 6. [Knowledge Integration and Data Handling](Knowledge%20Integration%20and%20Data%20Handling/) | 10% | Integrating external knowledge and managing diverse data types |
+| 7. [NVIDIA Platform Implementation](NVIDIA%20Platform%20Implementation/) | 7% | Using NVIDIA's AI hardware and software platforms for agentic AI |
+| 8. [Run, Monitor, and Maintain](Run%2C%20Monitor%2C%20and%20Maintain/) | 5% | Operating, monitoring and maintaining agentic systems after deployment |
+| 9. [Safety, Ethics, and Compliance](Safety%2C%20Ethics%2C%20and%20Compliance/) | 5% | Responsible operation, ethical standards, and legal and regulatory compliance |
+| 10. [Human-AI Interaction and Oversight](Human-AI%20Interaction%20and%20Oversight/) | 5% | Systems that support effective human oversight of and interaction with agents |
 
-The `exam_weight` field in each note keeps the study guide's value.
+The September 2025 study guide PDF listed different weights for two domains (Deployment and Scaling 5%, Run, Monitor, and Maintain 7%). The certification page is newer, so this repo uses it.
 
 ## How this repo differs
 
