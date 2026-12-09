@@ -41,6 +41,7 @@ objective: "Ensure compliance with licensing and regulatory standards."
 ## Coverage gap
 
 - None of the readings give a general framework for software or model licensing. The only licensing points are the distillation-licence caution and the Guardrails Apache 2.0 and NVIDIA Build terms.
+- Filled in **Beyond the Guide** (outside the guide's readings): [Licensing for Agents, Models, and Data](../Beyond%20the%20Guide/Licensing%20for%20Agents%2C%20Models%2C%20and%20Data.md)
 
 ## Sources
 

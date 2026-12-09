@@ -40,6 +40,7 @@ objective: "Deploy NVIDIA NIM microservices for high-performance inference."
 ## Coverage gap
 
 - The guide's step-by-step NIM deployment page (Run:ai) now redirects to a docs home page, so container-level deployment steps (NGC key, docker run, ports, cache) aren't covered by any available reading.
+- Filled in **Beyond the Guide** (outside the guide's readings): [Deploying a NIM Container](../Beyond%20the%20Guide/Deploying%20a%20NIM%20Container.md)
 
 ## Sources
 

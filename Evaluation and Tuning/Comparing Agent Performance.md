@@ -35,6 +35,7 @@ objective: "Compare agent performance across tasks and datasets."
 ## Coverage gap
 
 - None of the readings cover statistical methods for comparing agents (significance testing, benchmark suites) or comparing across datasets beyond the A/B and offline-set practices described.
+- Filled in **Beyond the Guide** (outside the guide's readings): [Comparing Agents with Statistics](../Beyond%20the%20Guide/Comparing%20Agents%20with%20Statistics.md)
 
 ## Sources
 

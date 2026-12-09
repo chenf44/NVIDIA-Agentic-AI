@@ -40,6 +40,7 @@ objective: "Build intuitive UIs with user-in-the-loop interaction."
 ## Coverage gap
 
 - None of the readings cover UI design principles (layout, accessibility, how to word confirmation prompts). The guidance here is about where humans enter the flow and what the UI shows.
+- Filled in **Beyond the Guide** (outside the guide's readings): [Streaming Responses](../Beyond%20the%20Guide/Streaming%20Responses.md) · [UI Design for Human-Agent Interaction](../Beyond%20the%20Guide/UI%20Design%20for%20Human-Agent%20Interaction.md)
 
 ## Sources
 

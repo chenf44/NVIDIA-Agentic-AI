@@ -37,6 +37,7 @@ objective: "Deploy and orchestrate multi-agent systems at production scale."
 ## Coverage gap
 
 - None of the Domain 4 readings describe how to deploy a multi-agent system specifically. They cover the governance platform (AI Factory) and LLM serving underneath. Agent-level patterns here come from Domain 1 readings.
+- Filled in **Beyond the Guide** (outside the guide's readings): [Inter-Agent Messaging Patterns](../Beyond%20the%20Guide/Inter-Agent%20Messaging%20Patterns.md)
 
 ## Sources
 

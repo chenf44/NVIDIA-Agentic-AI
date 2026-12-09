@@ -35,6 +35,7 @@ objective: "Develop dynamic conversation flows with real-time streaming and feed
 ## Coverage gap
 
 - None of the Domain 2 readings cover streaming. This note uses Domain 3's toolkit UI page and Domain 1 and 3 readings for feedback.
+- Filled in **Beyond the Guide** (outside the guide's readings): [Streaming Responses](../Beyond%20the%20Guide/Streaming%20Responses.md)
 
 ## Sources
 

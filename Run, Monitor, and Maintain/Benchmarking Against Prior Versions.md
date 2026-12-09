@@ -33,6 +33,7 @@ objective: "Continuously benchmark deployed agents against prior versions."
 ## Coverage gap
 
 - None of the Domain 8 readings describe a specific regression-benchmark harness for comparing agent versions. Domain 3's offline/online evaluation loop and A/B or shadow testing cover this (see 3.1 and 3.2).
+- Filled in **Beyond the Guide** (outside the guide's readings): [Comparing Agents with Statistics](../Beyond%20the%20Guide/Comparing%20Agents%20with%20Statistics.md)
 
 ## Sources
 

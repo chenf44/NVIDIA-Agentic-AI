@@ -43,6 +43,7 @@ objective: "Track logs, errors, and anomalies for root cause diagnosis."
 ## Coverage gap
 
 - The guide's “LangChain Tracing Concepts” page now redirects to a generic overview, so this note relies on Portkey tracing and the Domain 3 Microsoft lesson for traces and spans.
+- Filled in **Beyond the Guide** (outside the guide's readings): [Tracing, Logs, and Audit Trails](../Beyond%20the%20Guide/Tracing%2C%20Logs%2C%20and%20Audit%20Trails.md)
 
 ## Sources
 

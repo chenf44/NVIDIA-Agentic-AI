@@ -37,6 +37,7 @@ objective: "Apply logic trees, prompt chains, and stateful orchestration for mul
 ## Coverage gap
 
 - None of the readings teach logic trees as a reasoning technique. The only mentions are Graph of Thought (named in arXiv:2502.05439) and decision trees as one part of a multi-agent workflow (NVIDIA glossary).
+- Filled in **Beyond the Guide** (outside the guide's readings): [Logic Trees and Tree-Search Reasoning](../Beyond%20the%20Guide/Logic%20Trees%20and%20Tree-Search%20Reasoning.md)
 
 ## Sources
 

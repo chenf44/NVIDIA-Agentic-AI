@@ -37,6 +37,7 @@ objective: "Design and enforce system security and audit trails."
 ## Coverage gap
 
 - None of the Domain 9 readings show how to build an audit log for an agent. The EU AI Act sets the requirement; Domain 8's Portkey tagging (8.5) and Domain 10's OneReach audit trails (10.3) are the closest implementations.
+- Filled in **Beyond the Guide** (outside the guide's readings): [Tracing, Logs, and Audit Trails](../Beyond%20the%20Guide/Tracing%2C%20Logs%2C%20and%20Audit%20Trails.md)
 
 ## Sources
 

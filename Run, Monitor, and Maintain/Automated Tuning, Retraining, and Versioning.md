@@ -28,6 +28,7 @@ objective: "Implement automated tuning, retraining, and versioning in production
 ## Coverage gap
 
 - None of the Domain 8 readings describe automated retraining pipelines or model registries. Related material from other domains: the data flywheel (10.2), NeMo RL post-training (5.5) and the Agent Toolkit optimizer and RL fine-tuning (7.3).
+- Filled in **Beyond the Guide** (outside the guide's readings): [CI/CD, Model Registry, and Retraining](../Beyond%20the%20Guide/CI-CD%2C%20Model%20Registry%2C%20and%20Retraining.md)
 
 ## Sources
 
